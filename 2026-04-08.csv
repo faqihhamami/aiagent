@@ -1,0 +1,9 @@
+time,cpu,ram,insight
+14:00:40,2.2,63.3,"Tidak ada informasi yang cukup untuk menentukan apakah ada lonjakan, stabilitas, atau perlu perhatian pada penggunaan CPU dan RAM."
+14:01:46,16.3,95.1,"Ada lonjakan CPU sebesar 2.2% pada menit terakhir dan RAM tetap konstan, sehingga perlu diperhatikan untuk mencegah kehabisan sumber daya atau overheat."
+14:03:51,3.2,63.9,"Ada lonjakan penggunaan RAM yang signifikan dari 63,3% menjadi 95,1%, yang menunjukkan peningkatan besar dan perlu diawasi lebih dekat."
+14:04:54,0.5,66.3,"Ada lonjakan penggunaan RAM sebesar 31,8% dalam beberapa menit terakhir."
+14:05:57,0.6,65.2,"Penggunaan CPU dan RAM dalam menit terakhir tidak terlihat mengalami lonjakan signifikan, tetapi masih memerlukan perhatian karena beberapa nilai yang masih cukup tinggi."
+14:07:00,12.8,95.0,"Terdapat lonjakan penggunaan RAM dan CPU pada menit 14:01, kemungkinan karena aplikasi atau aktivitas yang meminta sumber daya komputasi lebih banyak."
+14:09:42,3.4,63.4,"Ada lonjakan penggunaan CPU pada menit 14:05:57 dengan nilai 0.6%, kemudian stabil, dan tidak ada gejala yang memerlukan perhatian."
+14:10:46,1.4,62.4,"Terdapat lonjakan besar pada CPU dan RAM, kemungkinan disebabkan oleh aktivitas yang signifikan atau penggunaan sumber daya yang ekstrem."
